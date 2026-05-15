@@ -1,0 +1,108 @@
+.history-page { min-height: 80vh; }
+
+.page-hero {
+  background: var(--dark);
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 48px;
+}
+
+/* Empty state */
+.empty-state {
+  text-align: center;
+  padding: 80px 24px;
+  border: 1px dashed var(--border);
+  border-radius: var(--radius);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.empty-icon { font-size: 3rem; }
+
+.empty-state h3 {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  letter-spacing: 0.5px;
+}
+
+.empty-state p { color: var(--muted); font-size: 0.9rem; }
+
+/* History list */
+.history-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.history-count {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  letter-spacing: 1px;
+  color: var(--muted);
+}
+
+.btn-sm { padding: 8px 18px; font-size: 0.82rem; }
+
+.history-list { display: flex; flex-direction: column; gap: 12px; }
+
+.history-row {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 20px 24px;
+  cursor: default;
+}
+
+.history-index {
+  font-family: var(--font-display);
+  font-size: 0.9rem;
+  color: var(--yellow);
+  min-width: 40px;
+  opacity: 0.7;
+}
+
+.history-main { flex: 1; }
+
+.history-pair {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+}
+
+.h-from { color: var(--white); }
+.h-arrow { color: var(--yellow); }
+.h-to { color: var(--white); }
+
+.history-date { font-size: 0.75rem; color: var(--muted); }
+
+.history-amounts { text-align: right; }
+
+.h-input {
+  font-size: 0.88rem;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+
+.h-result {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  color: var(--yellow);
+  letter-spacing: 0.5px;
+}
+
+.h-result span, .h-input span {
+  font-size: 0.8rem;
+  opacity: 0.6;
+  font-family: var(--font-body);
+}
+
+@media (max-width: 600px) {
+  .history-row { flex-wrap: wrap; }
+  .history-amounts { width: 100%; text-align: left; }
+}
